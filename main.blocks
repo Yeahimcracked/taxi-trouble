@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="y+(F.,K=;Wy$jN-N3^o?">mySprite</variable><variable type="KIND_SpriteKind" id="K1hwmz@uAHxaUqAx|xSg">Player</variable><variable type="KIND_SpriteKind" id="V:u-WVSw[#y)W*HS::U*">Projectile</variable><variable type="KIND_SpriteKind" id="zg=ntypkEEoWRb}t7)3[">Food</variable><variable type="KIND_SpriteKind" id="c9/p=y41-+sfunMYqDo!">Enemy</variable></variables><block type="pxt-on-start" id=".%A`:L*}J#cTlSLh6pbs" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="nXE*kr1VS:zYM6-0gc}*"><field name="VAR" id="y+(F.,K=;Wy$jN-N3^o?">mySprite</field><value name="VALUE"><shadow type="math_number" id="NPZ{pG/0dowp(2R.~kS4"><field name="NUM">0</field></shadow><block type="spritescreate" id="EY5BV~0wy49-7Vt/}mfG"><value name="img"><shadow type="screen_image_picker" id="G`~m#lE[Gds^^9zyketq"><field name="img">img`
+. . . . . . . e e e e e . . . . 
+. . . . . e e 5 5 5 5 5 e . . . 
+. . . . e e 5 5 5 5 5 5 5 e . . 
+. . . . e 9 5 5 5 5 5 5 5 b e . 
+. . e e 9 9 5 5 5 5 5 5 5 9 b e 
+. e 5 5 9 9 5 5 5 5 5 5 5 9 9 e 
+e 5 5 5 9 9 5 5 5 5 5 5 5 9 9 e 
+e 5 5 5 9 9 e e e e e e e 9 9 e 
+e 5 5 5 9 b e b b b e b e b 9 e 
+e 5 e e e e b b b b e b b e b e 
+e e 3 e e e 5 5 5 5 e 5 5 e e e 
+e 3 e e e e e e e e e e e e e e 
+e e e e e e e e e e e e e e e e 
+e e e e f f f e e e e f f f e e 
+e e e f c b b f e e f c b b f . 
+. . . . f f f . . . . f f f . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="b}{o_6S9#]0,Wru0Rh{U"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="set_current_tilemap" id="QfQ{_WqnvDk*}M@Mc1q+"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="iEVD(oP+qLXw||S3AleO"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="game_control_sprite" id=";wZd7NDG|k_p]Fp9c%tA"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="+82aRTmQJjEw()YeFB6}"><field name="VAR" id="y+(F.,K=;Wy$jN-N3^o?">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="2i=c1~Ipl?YKS[f()etV"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="x_h]RNbSGb8sIlVaZh`B"><field name="speed">100</field></shadow></value><next><block type="camerafollow" id="Z-+F6_v{Tj6Y|@r;D4ED"><value name="sprite"><block type="variables_get" id="r!5R)orynF[?B|wOfx)X"><field name="VAR" id="y+(F.,K=;Wy$jN-N3^o?">mySprite</field></block></value></block></next></block></next></block></next></block></statement></block></xml>
